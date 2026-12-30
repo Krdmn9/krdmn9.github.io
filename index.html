@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brainsmith privacy policy</title>
+    <style>
+      @font-face {
+        font-family: Brainsmith;
+        src: url('brainsmith.woff2') format('woff2');
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        background: #dbe9ea url('ice.webp') center bottom / cover no-repeat fixed;
+      }
+      body {
+        display: grid;
+        place-items: center;
+        min-height: 100svh;
+        padding: 6px 0;
+        overflow-x: hidden;
+        color: #43301d;
+        font:
+          15px/1.4 Brainsmith,
+          sans-serif;
+      }
+      /* The frame (1300×719) keeps its corners and its title plank; only the logs at the sides get longer */
+      .frame {
+        --width: min(1040px, 74vw);
+        --unit: calc(var(--width) / 1300);
+        position: relative;
+        width: var(--width);
+        border-style: solid;
+        border-width: calc(165 * var(--unit)) calc(175 * var(--unit)) calc(150 * var(--unit));
+        border-image: url('frame.webp') 165 175 150 fill stretch;
+      }
+      .name {
+        position: absolute;
+        top: calc(-94 * var(--unit));
+        left: 50%;
+        translate: -50% -50%;
+        color: #f7e7c4;
+        font-size: calc(46 * var(--unit));
+        line-height: 1;
+        -webkit-text-stroke: calc(9 * var(--unit)) #43301d;
+        paint-order: stroke fill;
+      }
+      article {
+        columns: 2;
+        column-gap: 36px;
+      }
+      h1,
+      h1 + p {
+        column-span: all;
+      }
+      h1 {
+        font-size: 25px;
+        line-height: 1.1;
+      }
+      h2 {
+        margin-top: 13px;
+        font-size: 17px;
+        line-height: 1.2;
+        break-after: avoid;
+      }
+      /* The two columns start at the same height */
+      h1 + p {
+        margin-bottom: 10px;
+      }
+      h1 + p + h2 {
+        margin-top: 0;
+      }
+      p {
+        break-inside: avoid;
+      }
+      .whole {
+        white-space: nowrap;
+      }
+      a {
+        color: inherit;
+      }
+      .language {
+        position: absolute;
+        bottom: calc(-104 * var(--unit));
+        left: 50%;
+        translate: -50% 50%;
+        width: 132px;
+        aspect-ratio: 420 / 167;
+        padding: 0 0 3px;
+        border: 0;
+        background: url('button-orange.webp') center / 100% 100% no-repeat;
+        color: #fff6e0;
+        font:
+          18px/1 Brainsmith,
+          sans-serif;
+        -webkit-text-stroke: 4px #43301d;
+        paint-order: stroke fill;
+        cursor: pointer;
+      }
+      .language:active {
+        translate: -50% calc(50% + 2px);
+      }
+      :focus-visible {
+        outline: 3px solid #43301d;
+        outline-offset: 3px;
+      }
+      /* The two fighters stand in front of the frame and breathe as in the game */
+      .hero,
+      .monster {
+        position: fixed;
+        bottom: 5vh;
+        transform-origin: 50% 100%;
+        animation: breathe 2.2s ease-in-out infinite;
+        pointer-events: none;
+      }
+      .hero {
+        z-index: 1;
+        left: max(0px, 50% - min(520px, 37vw) - 200px);
+        height: min(54vh, 34vw, 450px);
+        aspect-ratio: 870 / 1255;
+      }
+      .hero img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: bottom;
+      }
+      .monster {
+        z-index: 1;
+        right: max(4px, 50% - min(520px, 37vw) - 190px);
+        height: min(36vh, 22vw, 300px);
+        animation-duration: 1.8s;
+      }
+      @keyframes breathe {
+        50% {
+          scale: 1.012 0.982;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hero,
+        .monster {
+          animation: none;
+        }
+      }
+      /* A narrow window gets the upright frame of the game (643×707); the text scrolls inside it, as in the game */
+      @media (max-width: 1000px) {
+        body {
+          padding: 0;
+        }
+        .hero,
+        .monster {
+          display: none;
+        }
+        .frame {
+          --width: min(98vw, 560px);
+          --unit: calc(var(--width) / 643);
+          height: min(94svh, 860px);
+          border-width: calc(135 * var(--unit)) calc(110 * var(--unit)) calc(122 * var(--unit));
+          border-image: url('dialog.webp') 135 110 122 fill stretch;
+        }
+        .name {
+          top: calc(-77 * var(--unit));
+          font-size: calc(36 * var(--unit));
+        }
+        .language {
+          bottom: calc(-62 * var(--unit));
+        }
+        main {
+          height: 100%;
+          padding: 4px 12px 0;
+          overflow-y: auto;
+        }
+        article {
+          columns: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <img src="layer-weapon-3-stand.webp" alt="" />
+      <img src="layer-head-man-stand.webp" alt="" />
+      <img src="layer-armor-3-stand.webp" alt="" />
+      <img src="layer-helmet-3-stand.webp" alt="" />
+      <img src="layer-shield-3-stand.webp" alt="" />
+    </div>
+    <div class="frame">
+      <div class="name">Brainsmith</div>
+      <main tabindex="0">
+        <article lang="en"><h1>Brainsmith privacy policy</h1>
+<p>Last updated: December 30, 2026</p>
+<h2>In short</h2>
+<p>Brainsmith needs no account and never asks for your name, email or location. What you do in the game is not sent to us.</p>
+<h2>Your progress</h2>
+<p>Your progress and the name you type in the game stay on your own phone; if you remove the game, they are deleted too. If you are connected to Google Play Games, a copy is kept in your own Google account, so it is not lost on a new phone. You can delete it in the settings of the Play Games app.</p>
+<h2>Purchases</h2>
+<p>Google Play handles the payment; your card details never reach us. The game only knows which pack you bought, so it can give you the items.</p>
+<h2>Ads</h2>
+<p>You can choose to watch ads for rewards. Google AdMob shows them and may collect information such as your device's advertising ID, IP address and app usage to do so. In Europe you are asked first; you can change your choice in Settings, Privacy with the “Ad choices” button. Details: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+<h2>Notifications</h2>
+<p>Your phone sets up the reminders itself. You can turn them off in the settings of your phone.</p>
+<h2>Children</h2>
+<p>The game is not aimed at children under 13 and does not knowingly collect personal information from children.</p>
+<h2>Contact</h2>
+<p>For questions, write to the developer email address on the Google Play page.</p></article>
+        <article lang="tr"><h1>Brainsmith gizlilik politikası</h1>
+<p>Son güncelleme: 30 Aralık 2026</p>
+<h2>Kısaca</h2>
+<p>Brainsmith hesap açtırmaz; adını, <span class="whole">e-postanı</span> ya da konumunu istemez. Oyunda yaptıkların bize gelmez.</p>
+<h2>İlerlemen</h2>
+<p>Oyundaki ilerlemen ve oyuna yazdığın ad kendi telefonunda durur; oyunu silersen o da silinir. Google Play Games'e bağlıysan, yeni telefonda kaybolmasın diye bir kopyası kendi Google hesabında tutulur. Onu Play Games uygulamasının ayarlarından silebilirsin.</p>
+<h2>Satın almalar</h2>
+<p>Ödemeyi Google Play alır; kart bilgin bize ulaşmaz. Oyun yalnız hangi paketi aldığını bilir, ödülü vermek için.</p>
+<h2>Reklamlar</h2>
+<p>İstersen ödül karşılığı reklam izleyebilirsin. Reklamları Google AdMob gösterir; bunun için cihazının reklam kimliği, IP adresi ve uygulama kullanımı gibi bilgileri toplayabilir. Avrupa'da önce izin sorulur; tercihini Ayarlar, Gizlilik içindeki “Reklam tercihleri” düğmesiyle değiştirebilirsin. Ayrıntı: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+<h2>Bildirimler</h2>
+<p>Hatırlatmaları telefonun kendisi kurar. Telefonun ayarlarından kapatabilirsin.</p>
+<h2>Çocuklar</h2>
+<p>Oyun 13 yaş altını hedeflemez ve bilerek çocuklardan kişisel bilgi toplamaz.</p>
+<h2>İletişim</h2>
+<p>Soruların için Google Play sayfasındaki geliştirici <span class="whole">e-posta</span> adresine yaz.</p></article>
+      </main>
+      <button class="language"></button>
+    </div>
+    <img class="monster" src="penguin-stand.webp" alt="" />
+    <script>
+      // Without scripts both languages stay visible
+      const button = document.querySelector('.language');
+      function show(language) {
+        document.documentElement.lang = language;
+        for (const article of document.querySelectorAll('article'))
+          article.hidden = article.lang !== language;
+        button.textContent = language === 'tr' ? 'English' : 'Türkçe';
+        button.lang = language === 'tr' ? 'en' : 'tr';
+      }
+      button.addEventListener('click', () => show(button.lang));
+      show(
+        location.hash === '#tr' || (!location.hash && navigator.language.startsWith('tr'))
+          ? 'tr'
+          : 'en',
+      );
+    </script>
+  </body>
+</html>
